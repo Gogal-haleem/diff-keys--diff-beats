@@ -1,0 +1,20 @@
+.keys{
+    display:flex;
+    flex-direction: row;
+    gap:40px;
+    margin-left:60px;
+
+}
+
+.key{
+    display:flex;
+    flex-direction: column;
+text-align: center;
+border:2px solid black;
+width:160px;
+margin-top:180px;
+}
+
+kbd{
+    font-size: 25px;
+}
