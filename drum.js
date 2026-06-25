@@ -6,5 +6,7 @@ window.addEventListener('keydown',(e)=>{
   if(!audio) return;
   audio.currentTime=0;
   const clone=audio.cloneNode(true);
+
+  
     audio.play();
 });
